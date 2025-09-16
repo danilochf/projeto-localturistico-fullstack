@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  font-family: 'Open Sans';
+}
+
+body{
+  background-color: #F5F4F0;
+}
+
+#page {
+    box-sizing: border-box;
+    width: 1120px;    
+    margin: 88px auto 80px;
+}
+
+img {
+  border-radius: 28px;  
+  width: 100%;
+  margin: 40px 0 0 0;  
+}
+
+p {
+  font-size: 16px;
+  font-weight: normal;
+  color: #1B1B1B;
+}
+
+.headline {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: bold; /* a fonte fica em negrito */
+  color: #e1624f;
+  text-transform: uppercase; /* a fonte fica com todas as letras em maiúsculo */
+}
+
+h1{
+  line-height: 150%;
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 36px;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 22px;
+  font-style: italic; /* Muda estilo da fonte para itálico */
+  text-align: center;
+  color: #333333;
+  margin-top: 24px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 40px 0;
+  background-color: #696969;
+}
+
+#yonggungsa{
+  margin-top: 64px;
+}
+
+#yonggungsa p:last-of-type{
+  font-weight: bold;
+}
+
+#yonggungsa img{
+  margin: 64px 0 20px 0;
+  height: 375px;
+  object-fit: cover; 
+}
+
+#beomeo-sa img{
+  margin: 48px 0 20px 0;
+  height: 375px;
+  object-fit: cover; 
+}
+
+#beomeo-sa p:last-of-type{
+  font-weight: bold;
+}
+
+#yongdusan img{
+  margin: 48px 0 20px 0;
+  height: 375px;
+  object-fit: cover; 
+}
+
+#yongdusan p:last-of-type{
+  font-weight: bold;
+}
+
+h2{
+  line-height: 150%;
+  margin: 2px 0 8px 0;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+h3{
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 0 4px 8px;
+}
+
+#conclusao{
+  text-align: center;
+}
+
+ul li{
+  margin-left: 22px;
+}
+
+#yonggungsa ul li::marker, #yonggungsa li, #beomeo-sa ul li::marker, #beomeo-sa li {
+  color: #0C51A7;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+#yongdusan ul li:nth-child(1)::marker, #yongdusan li:nth-child(1) {
+  color: #591B98;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+#yongdusan ul li:nth-child(2)::marker, #yongdusan li:nth-child(2) {
+  color: #E5245E;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+#yongdusan ul li:nth-child(3)::marker, #yongdusan li:nth-child(3) {
+  color: #E95E10;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+footer {
+  text-align: center;
+  color: #333;
+  padding-bottom: 48px;  
+}
+
+footer img{
+  vertical-align: middle;
+  width: auto;
+  margin: 0px;
+}
